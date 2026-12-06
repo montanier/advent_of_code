@@ -1,0 +1,14 @@
+[package]
+name = "day_3"
+edition = "2024"
+
+[dependencies]
+array2d = "0.3.2"
+
+[[bin]]
+path = "main.rs"
+name = "out"
+
+[[bin]]
+path = "test-rotation.rs"
+name = "test"
